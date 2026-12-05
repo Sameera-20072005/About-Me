@@ -37,31 +37,36 @@
 
 ### 👩‍💻 Programming Languages
 
-<p align="left">
-<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js,mysql](https://skillicons.dev/icons?i=python,java,c,cpp,js,mysql)" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🌐 Web Development
 
-<p align="left">
-<img src="[https://skillicons.dev/icons?i=html,css,react,vite,spring,fastapi](https://skillicons.dev/icons?i=html,css,react,vite,spring,fastapi)" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 ### 🤖 AI, Machine Learning & Data Science
 
-<p align="left">
-<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" />
-</p>
-
-`NumPy` • `Pandas` • `Matplotlib` • `Generative AI` • `LLMs` • `Prompt Engineering`
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ### 🗄️ Databases & Developer Tools
 
-<p align="left">
-<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,figma,postman](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,figma,postman)" />
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
----
 
 ## 🚀 Featured Projects
 
@@ -141,27 +146,17 @@ An AI-focused project for your research-oriented application.
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Sameera-20072005&show_icons=true&theme=tokyonight&hide_border=true)
 
-<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sameera-20072005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Sameera-20072005\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>
+![GitHub Streak](https://streak-stats.demolab.com/?user=Sameera-20072005&theme=tokyonight&hide_border=true)
 
-<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Sameera-20072005&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sameera-20072005\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-<br/>
-
-<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sameera-20072005&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sameera-20072005\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-
-</div>
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Sameera-20072005&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sameera-20072005&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sameera-20072005\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph"/>
-
-</div>
+![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sameera-20072005&theme=tokyo-night&hide_border=true)
 
 ---
 
