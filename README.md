@@ -21,17 +21,66 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Third-year B.Tech student in **Artificial Intelligence and Data Science**.
-- 🏫 Studying at **Sri Eshwar College of Engineering, Coimbatore**.
-- 💡 Interested in Artificial Intelligence, Machine Learning and Data Science.
-- 💻 Practicing Data Structures and Algorithms using Java.
-- 🤖 Exploring Generative AI, LLMs, RAG and intelligent systems.
-- 🚀 Building real-world AI-powered and full-stack applications.
-- 🌱 Constantly learning new technologies and exploring innovative ideas.
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
 
-**My goal:** To become a skilled AI/ML Engineer and build intelligent, impactful and reliable solutions.
+### 🎓 EDUCATION
 
----
+**B.Tech Artificial Intelligence & Data Science**
+
+Sri Eshwar College of Engineering,Coimbatore, India
+
+`2024 – 2028`
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🧠 AREAS OF INTEREST
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-161B22?style=flat-square&logo=openai&logoColor=white)
+![ML](https://img.shields.io/badge/Machine_Learning-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![DS](https://img.shields.io/badge/Data_Science-161B22?style=flat-square&logo=databricks&logoColor=white)
+![GenAI](https://img.shields.io/badge/Generative_AI-161B22?style=flat-square&logo=google&logoColor=4285F4)
+![LLM](https://img.shields.io/badge/LLMs_%26_RAG-161B22?style=flat-square&logo=openai&logoColor=white)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+### ⚡ CURRENT FOCUS
+
+![Java](https://img.shields.io/badge/Java_DSA-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![AI](https://img.shields.io/badge/AI%2FML_Projects-161B22?style=flat-square&logo=python&logoColor=3776AB)
+![Fullstack](https://img.shields.io/badge/Full--Stack_Development-161B22?style=flat-square&logo=react&logoColor=61DAFB)
+![Systems](https://img.shields.io/badge/Intelligent_Systems-161B22?style=flat-square&logo=probot&logoColor=white)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🌱 EXPLORING
+
+![Tech](https://img.shields.io/badge/Emerging_Technologies-161B22?style=flat-square&logo=googlechrome&logoColor=white)
+![Problem](https://img.shields.io/badge/Problem_Solving-161B22?style=flat-square&logo=leetcode&logoColor=FFA116)
+![Innovation](https://img.shields.io/badge/Innovation-161B22?style=flat-square&logo=lightbulb&logoColor=yellow)
+![Ideas](https://img.shields.io/badge/Creative_Ideas-161B22?style=flat-square&logo=github&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+### 🚀 MY APPROACH
+
+**LEARN &nbsp; · &nbsp; BUILD &nbsp; · &nbsp; SOLVE &nbsp; · &nbsp; INNOVATE**
+
+</div>
+
 
 ## 🛠️ Tech Stack & Tools
 
