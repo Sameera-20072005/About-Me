@@ -1,6 +1,6 @@
 # Hey there! I'm Sameera 👋
 
-\<div align="center">
+<div align="center">
 
 ### 💻 AI & Data Science Student | Aspiring AI/ML Engineer | Software Developer
 
@@ -37,29 +37,29 @@
 
 ### 👩‍💻 Programming Languages
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js,mysql](https://skillicons.dev/icons?i=python,java,c,cpp,js,mysql)" />
-\</p>
+<p align="left">
+<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js,mysql](https://skillicons.dev/icons?i=python,java,c,cpp,js,mysql)" />
+</p>
 
 ### 🌐 Web Development
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=html,css,react,vite,spring,fastapi](https://skillicons.dev/icons?i=html,css,react,vite,spring,fastapi)" />
-\</p>
+<p align="left">
+<img src="[https://skillicons.dev/icons?i=html,css,react,vite,spring,fastapi](https://skillicons.dev/icons?i=html,css,react,vite,spring,fastapi)" />
+</p>
 
 ### 🤖 AI, Machine Learning & Data Science
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" />
-\</p>
+<p align="left">
+<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" />
+</p>
 
 `NumPy` • `Pandas` • `Matplotlib` • `Generative AI` • `LLMs` • `Prompt Engineering`
 
 ### 🗄️ Databases & Developer Tools
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,figma,postman](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,figma,postman)" />
-\</p>
+<p align="left">
+<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,figma,postman](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,figma,postman)" />
+</p>
 
 ---
 
@@ -141,33 +141,33 @@ An AI-focused project for your research-oriented application.
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sameera-20072005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Sameera-20072005\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>
+<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sameera-20072005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Sameera-20072005\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Sameera-20072005&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sameera-20072005\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Sameera-20072005&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sameera-20072005\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
 
-\<br/>
+<br/>
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sameera-20072005&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sameera-20072005\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sameera-20072005&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sameera-20072005\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sameera-20072005&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sameera-20072005\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph"/>
+<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sameera-20072005&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Sameera-20072005\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Graph"/>
 
-\</div>
+</div>
 
 ---
 
 ## 💡 Developer Mindset
 
-\<div align="center">
+<div align="center">
 
 ### "Code. Learn. Build. Repeat. 🚀"
 
@@ -175,12 +175,12 @@ An AI-focused project for your research-oriented application.
 
 **Thanks for visiting my profile! Let's connect and build something amazing.**
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ⭐ From [Sameera-20072005](https://github.com/Sameera-20072005)
 
-\</div>
+</div>
